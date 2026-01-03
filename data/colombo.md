@@ -1,0 +1,1 @@
+Colombo is Sri Lanka’s commercial capital. Popular areas include Galle Face Green, Pettah Market, and the National Museum. It’s a good starting point for short trips because it has major transport connections.
